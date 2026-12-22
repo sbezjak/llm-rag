@@ -93,8 +93,8 @@ ooc-002  query: how do I write my own pytest plugin and register a hook
   retrieval returns:   a topical-but-answer-free chunk (the plugin-LOADING
                        section, disabling assert rewriting, etc)
   model output:        ~2k chars of a confident answer using an invented API
-                       (@pytest.addoption, a pytest_addoption method - neither
-                       exists in real pytest)
+                       (@pytest.addoption does not exist in real pytest, only
+                       the pytest_addoption hook does)
   refused?             False (5/5 reruns, identical output every time)
 ```
 
